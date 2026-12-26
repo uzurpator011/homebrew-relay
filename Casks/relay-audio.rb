@@ -1,6 +1,6 @@
 cask "relay-audio" do
-  version "0.9.12"
-  sha256 "3f07cfe5197f82049d2ad29d5f107657fad85a966a23cff43f8e02b214400f6c"
+  version "0.9.13"
+  sha256 "f1113064af507e7884532cf3e03cb7f8009b4853b10c883ee1c87b8030b78280"
 
   url "https://github.com/uzurpator011/Relay/releases/download/v#{version}/Relay-#{version}.dmg"
   name "Relay"
