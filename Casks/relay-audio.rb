@@ -1,6 +1,6 @@
 cask "relay-audio" do
-  version "0.9.14"
-  sha256 "a3a20937b2e8d12c8ae660e1f25cea47a7fe30239ba269ef594c3206ada610a1"
+  version "0.9.28"
+  sha256 "260e78955a59b5701ae8d0421d86d9bf32d458cd1005157533b7f5648fd880f1"
 
   url "https://github.com/uzurpator011/Relay/releases/download/v#{version}/Relay-#{version}.dmg"
   name "Relay"
@@ -14,7 +14,7 @@ cask "relay-audio" do
   caveats <<~EOS
     Requires macOS 14.2 or later. This universal app is ad hoc signed and
     not notarized by Apple. Quit Relay before upgrading.
-    The optional RelayBus driver is managed separately in the Relay menu.
-    Disable RelayBus and remove its driver there before uninstalling the app.
+    No driver is included. If you use legacy RelayBus, switch macOS to
+    your physical output and disable RelayBus in the old app before upgrading.
   EOS
 end
