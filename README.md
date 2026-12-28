@@ -10,4 +10,4 @@ brew install --cask uzurpator011/relay/relay-audio
 
 Quit Relay before upgrading. To update, run `brew update` followed by `brew upgrade --cask uzurpator011/relay/relay-audio`.
 
-The optional RelayBus driver is installed separately from Relay’s menu. Disable and remove it from that menu before running `brew uninstall --cask uzurpator011/relay/relay-audio`.
+Relay 0.9.28 uses Core Audio process taps. No driver is included. If you use RelayBus, select your physical interface in macOS and disable RelayBus in the old app before upgrading. To remove the old driver, use the old app before upgrading.
